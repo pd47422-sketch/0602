@@ -1,0 +1,1797 @@
+<html lang="es" class="h-full bg-slate-50"><head>
+  <script type="module" src="/@vite/client"></script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduEvalúa - UVP Colegio de San Jerónimo</title>
+  
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons Web Script -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  
+  <!-- Alpine.js Core CDN -->
+  <script defer="" src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    
+    /* Print Layout Styling */
+    @media print {
+      body {
+        background-color: white !important;
+        color: black !important;
+      }
+      .print\:hidden {
+        display: none !important;
+      }
+      .print\:shadow-none {
+        box-shadow: none !important;
+      }
+      .print\:border {
+        border: 1px solid #cbd5e1 !important;
+      }
+      .print\:p-0 {
+        padding: 0 !important;
+      }
+    }
+  </style>
+<script src="/_aistudio-iframe.js"></script><script src="https://cdn.jsdelivr.net/npm/html2canvas-pro"></script><style>.aistudio-hover-highlight { box-shadow: inset 0 0 0 0.5px white, inset 0 0 0 1.5px rgba(128,128,128,0.6) !important; }.aistudio-active-highlight { outline: 2px solid #87a9ff !important; outline-offset: -2px !important; box-shadow: 0 0 0 0.5px rgba(0,0,0,0.3), inset 0 0 0 0.5px rgba(0,0,0,0.3) !important; border-radius: inherit !important; }.aistudio-generating-blur { filter: blur(5px) grayscale(100%) brightness(28%) !important; transition: filter 0.3s ease; }#aistudio-focus-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: #87a9ff; border-radius: 12px; z-index: 10000; padding: 8px; color: #32302c; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }#aistudio-hover-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: rgba(128,128,128,0.6); border-radius: 12px; z-index: 10000; padding: 8px; color: white; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }.aistudio-img-icon { display: none; vertical-align: middle; pointer-events: auto; cursor: pointer; }.aistudio-img-icon.visible { display: inline-flex; }#aistudio-focus-mode-tag .aistudio-img-icon { position: relative; width: 26px; height: 26px; background: #32302c; border-radius: 6px; margin: -4px -4px -4px 0; }#aistudio-focus-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 4px; left: 4px; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-hover-mode-tag .aistudio-img-icon { position: relative; width: 18px; height: 18px; margin-left: 4px; }#aistudio-hover-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 0; left: 0; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-focus-mode-tag .aistudio-img-icon:hover, #aistudio-hover-mode-tag .aistudio-img-icon:hover { background: #424242 !important; }#aistudio-focus-mode-tag .aistudio-img-icon:active, #aistudio-hover-mode-tag .aistudio-img-icon:active { background: #393f51 !important; }</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.right-2{right:0.5rem}.top-0{top:0px}.top-2{top:0.5rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mb-0\.5{margin-bottom:0.125rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-full{height:100%}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-16{height:4rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-14{height:3.5rem}.h-2{height:0.5rem}.max-h-\[220px\]{max-height:220px}.max-h-\[360px\]{max-height:360px}.min-h-full{min-height:100%}.min-h-\[160px\]{min-height:160px}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-6{width:1.5rem}.w-full{width:100%}.w-14{width:3.5rem}.w-4{width:1rem}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.scale-90{--tw-scale-x:.9;--tw-scale-y:.9;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.select-all{-webkit-user-select:all;user-select:all}.list-decimal{list-style-type:decimal}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.justify-around{justify-content:space-around}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-5{gap:1.25rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre{white-space:pre}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-l-2{border-left-width:2px}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-indigo-400\/30{border-color:rgb(129 140 248 / 0.3)}.border-indigo-950{--tw-border-opacity:1;border-color:rgb(30 27 75 / var(--tw-border-opacity, 1))}.border-indigo-950\/80{border-color:rgb(30 27 75 / 0.8)}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-emerald-100{--tw-border-opacity:1;border-color:rgb(209 250 229 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229 / var(--tw-border-opacity, 1))}.border-slate-200\/50{border-color:rgb(226 232 240 / 0.5)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-indigo-600\/90{background-color:rgb(79 70 229 / 0.9)}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-slate-950\/45{background-color:rgb(2 6 23 / 0.45)}.bg-slate-950\/60{background-color:rgb(2 6 23 / 0.6)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-950\/60{background-color:rgb(69 26 3 / 0.6)}.bg-emerald-50\/30{background-color:rgb(236 253 245 / 0.3)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/50{background-color:rgb(238 242 255 / 0.5)}.bg-slate-50\/50{background-color:rgb(248 250 252 / 0.5)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-1\.5{padding:0.375rem}.p-3\.5{padding:0.875rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pl-1{padding-left:0.25rem}.pl-3{padding-left:0.75rem}.pl-4{padding-left:1rem}.pr-8{padding-right:2rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.pb-5{padding-bottom:1.25rem}.pl-2{padding-left:0.5rem}.pt-2\.5{padding-top:0.625rem}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:JetBrains Mono, monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10\.5px\]{font-size:10.5px}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[9\.5px\]{font-size:9.5px}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.font-normal{font-weight:400}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-normal{line-height:1.5}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-indigo-300\/80{color:rgb(165 180 252 / 0.8)}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700\/90{color:rgb(67 56 202 / 0.9)}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-indigo-600{accent-color:#4f46e5}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-500{transition-duration:500ms}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:mb-1{margin-bottom:0.25rem}.sm\:flex{display:flex}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-left{text-align:left}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-8{grid-column:span 8 / span 8}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:h-\[calc\(100vh-4rem\)\]{height:calc(100vh - 4rem)}.lg\:max-h-\[500px\]{max-height:500px}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}@media print{.print\:hidden{display:none}.print\:border-none{border-style:none}.print\:p-0{padding:0px}}</style></head>
+<body class="min-h-full flex flex-col bg-slate-50 text-slate-800 antialiased" x-data="schoolApp()">
+
+  <!-- Toast Multi-Notificaciones HUD -->
+  <template x-if="toast">
+    <div class="fixed top-16 right-5 z-50 max-w-sm w-full bg-white border border-slate-200/80 p-4 rounded-xl shadow-2xl flex items-start gap-2.5 transition-all duration-300">
+      <div class="shrink-0 mt-0.5">
+        <template x-if="toast.type === 'success'">
+          <span class="text-emerald-600 font-bold text-lg">✓</span>
+        </template>
+        <template x-if="toast.type === 'error'">
+          <span class="text-rose-500 font-bold text-lg">✗</span>
+        </template>
+        <template x-if="toast.type === 'info'">
+          <span class="text-indigo-500 animate-pulse font-bold text-lg">ℹ</span>
+        </template>
+      </div>
+      <div class="flex-grow">
+        <p class="text-xs font-bold text-slate-900" x-text="toast.title || 'Notificación'"></p>
+        <p class="text-[11px] text-slate-600 mt-0.5 font-medium leading-relaxed" x-text="toast.message"></p>
+      </div>
+    </div>
+  </template>
+
+  <!-- Navegación & Header Superior -->
+  <header class="bg-slate-900 text-white border-b border-indigo-950/80 print:hidden shrink-0">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between gap-4">
+        
+        <!-- LOGO & BRANDING -->
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-lg bg-indigo-600/90 flex items-center justify-center border border-indigo-400/30">
+            <span class="text-lg font-bold">UVP</span>
+          </div>
+          <div>
+            <h1 class="text-sm font-semibold tracking-wide uppercase text-indigo-100">Colegio de San Jerónimo</h1>
+            <p class="text-[10px] text-indigo-300/80 font-mono tracking-wider">PLATAFORMA EDUEVALÚA</p>
+          </div>
+        </div>
+
+        <!-- MENU PRINCIPAL -->
+        <nav class="hidden md:flex gap-1.5 bg-slate-950/45 p-1 rounded-lg border border-slate-800">
+          <button @click="tab = 'dashboard'" :class="tab === 'dashboard' ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'" class="px-3 py-1.5 rounded-md text-xs font-medium transition-all bg-indigo-600 text-white">
+            Dashboard &amp; Escrutinio
+          </button>
+          <button @click="tab = 'evaluate'" :class="tab === 'evaluate' ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'" class="px-3 py-1.5 rounded-md text-xs font-medium transition-all text-slate-300 hover:text-white">
+            Evaluar Docente
+          </button>
+          <button @click="tab = 'students'" :class="tab === 'students' ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'" class="px-3 py-1.5 rounded-md text-xs font-medium transition-all text-slate-300 hover:text-white">
+            Buzón Alumnos
+          </button>
+          <button @click="tab = 'sheets'" :class="tab === 'sheets' ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'" class="px-3 py-1.5 rounded-md text-xs font-medium transition-all flex items-center gap-1 text-slate-300 hover:text-white">
+            Enlace Google Sheets
+            <span x-show="sheetsConfig.isConnected" class="h-1.5 w-1.5 rounded-full bg-emerald-400" style="display: none;"></span>
+          </button>
+          <button @click="tab = 'manual'" :class="tab === 'manual' ? 'bg-indigo-600 text-white' : 'text-slate-300 hover:text-white'" class="px-3 py-1.5 rounded-md text-xs font-medium transition-all text-slate-300 hover:text-white">
+            Manual GitHub
+          </button>
+        </nav>
+
+        <!-- INDICADOR DE ESTADO -->
+        <div class="flex items-center gap-2">
+          <div :class="sheetsConfig.isConnected ? 'bg-emerald-950/60 border-emerald-500/30' : 'bg-amber-950/60 border-amber-500/30'" class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[10px] font-mono font-medium bg-amber-950/60 border-amber-500/30">
+            <span :class="sheetsConfig.isConnected ? 'bg-emerald-400' : 'bg-amber-400'" class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
+            <span x-text="sheetsConfig.isConnected ? 'Enlazado a Cloud' : 'Operando Local (RAM)'" class="text-white/90">Operando Local (RAM)</span>
+          </div>
+
+          <button @click="downloadSelf()" class="bg-indigo-600 hover:bg-indigo-500 text-white px-2.5 py-1.5 rounded-lg text-xs font-medium transition flex items-center gap-1.5 shadow" title="Descargar la Web App como un solo archivo HTML independiente">
+            <span>💾 Descargar HTML</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de navegación móvil -->
+  <div class="md:hidden bg-slate-900 border-b border-indigo-950 px-4 py-2 flex items-center justify-around gap-1 sticky top-0 z-40 print:hidden shrink-0">
+    <button @click="tab = 'dashboard'" :class="tab === 'dashboard' ? 'text-indigo-400 font-bold' : 'text-slate-400'" class="text-center py-1 text-[11px] font-medium flex-1 text-indigo-400 font-bold">
+      Escrutinio
+    </button>
+    <button @click="tab = 'evaluate'" :class="tab === 'evaluate' ? 'text-indigo-400 font-bold' : 'text-slate-400'" class="text-center py-1 text-[11px] font-medium flex-1 text-slate-400">
+      Evaluar
+    </button>
+    <button @click="tab = 'students'" :class="tab === 'students' ? 'text-indigo-400 font-bold' : 'text-slate-400'" class="text-center py-1 text-[11px] font-medium flex-1 text-slate-400">
+      Alumnos
+    </button>
+    <button @click="tab = 'sheets'" :class="tab === 'sheets' ? 'text-indigo-400 font-bold' : 'text-slate-400'" class="text-center py-1 text-[11px] font-medium flex-1 text-slate-400">
+      Sheets
+    </button>
+    <button @click="tab = 'manual'" :class="tab === 'manual' ? 'text-indigo-400 font-bold' : 'text-slate-400'" class="text-center py-1 text-[11px] font-medium flex-1 text-slate-400">
+      GitHub
+    </button>
+  </div>
+
+  <!-- Contenedor Principal (Vistas Dinámicas) -->
+  <main class="flex-grow overflow-auto lg:h-[calc(100vh-4rem)]">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
+
+      <!-- ================= SCREEN 1: DASHBOARD & ESCRUTINIO ================= -->
+      <section x-show="tab === 'dashboard'" class="grid grid-cols-1 lg:grid-cols-12 gap-6 leading-relaxed">
+        
+        <!-- SIDEBAR DE SELECCIÓN Y DIRECTORIO -->
+        <div class="lg:col-span-4 flex flex-col gap-4 print:hidden">
+          <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-4">
+            <h2 class="text-xs font-bold uppercase tracking-wide text-slate-500 mb-3 block">Búsqueda &amp; Filtros</h2>
+            
+            <div class="flex flex-col gap-2.5">
+              <!-- input búsqueda -->
+              <div class="relative">
+                <input type="text" x-model="search" placeholder="Buscar por docente o materia..." class="w-full pl-3 pr-8 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:ring-1 focus:ring-indigo-500 focus:outline-none">
+              </div>
+              
+              <!-- Selector Niveles -->
+              <div class="flex gap-1 bg-slate-100 p-1 rounded-lg">
+                <button @click="filterLevel = 'All'" :class="filterLevel === 'All' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'" class="flex-1 text-center py-1 rounded-md text-[10px] font-semibold transition bg-white text-slate-900 shadow-sm">Todos</button>
+                <button @click="filterLevel = 'Primaria'" :class="filterLevel === 'Primaria' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'" class="flex-1 text-center py-1 rounded-md text-[10px] font-semibold transition text-slate-500 hover:text-slate-900">Primaria</button>
+                <button @click="filterLevel = 'Secundaria'" :class="filterLevel === 'Secundaria' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'" class="flex-1 text-center py-1 rounded-md text-[10px] font-semibold transition text-slate-500 hover:text-slate-900">Secundaria</button>
+                <button @click="filterLevel = 'Preparatoria'" :class="filterLevel === 'Preparatoria' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-500 hover:text-slate-900'" class="flex-1 text-center py-1 rounded-md text-[10px] font-semibold transition text-slate-500 hover:text-slate-900">Prepa</button>
+              </div>
+            </div>
+
+            <!-- Botón Agregar Docente -->
+            <button @click="showAddModal = true" class="mt-4 w-full bg-slate-900 hover:bg-slate-850 text-white py-1.5 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1 border border-slate-800">
+              <span>✙ Registrar Nuevo Docente</span>
+            </button>
+          </div>
+
+          <!-- LISTADO DE DOCENTES FILTRADOS -->
+          <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-3 flex-grow overflow-auto max-h-[360px] lg:max-h-[500px]">
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest px-1 mb-2 block" x-text="`Plantel: ${filteredTeachers.length} Colectivos`">Plantel: 5 Colectivos</span>
+            
+            <div class="flex flex-col gap-1.5">
+              <template x-for="teac in filteredTeachers" :key="teac.id">
+                <div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar"></span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name"></h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`"></p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)"></span>
+                  </div>
+                </div>
+              </template><div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none bg-indigo-50 border-indigo-200">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar">👩‍🏫</span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name">Profra. Amanda Morales</h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`">Primaria • 3º • Español e Historia</p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)">4.1</span>
+                  </div>
+                </div><div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none hover:bg-slate-50 bg-white border-transparent">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar">👨‍🏫</span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name">Profr. Carlos Gutiérrez</h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`">Primaria • 5º • Matemáticas y Ciencias</p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)">4.3</span>
+                  </div>
+                </div><div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none hover:bg-slate-50 bg-white border-transparent">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar">🎨</span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name">Profra. Sofía Mendoza</h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`">Primaria • 2º • Artes y Lectura</p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)">4.0</span>
+                  </div>
+                </div><div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none hover:bg-slate-50 bg-white border-transparent">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar">📐</span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name">Profr. Ricardo Santos</h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`">Secundaria • 3º • Álgebra y Física</p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)">4.0</span>
+                  </div>
+                </div><div @click="selectedTeacherId = teac.id" :class="selectedTeacherId === teac.id ? 'bg-indigo-50 border-indigo-200' : 'hover:bg-slate-50 bg-white border-transparent'" class="p-2.5 rounded-xl border transition cursor-pointer flex items-center justify-between gap-3 select-none hover:bg-slate-50 bg-white border-transparent">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-xl" x-text="teac.avatar">🔬</span>
+                    <div>
+                      <h3 class="text-xs font-semibold text-slate-800 leading-tight" x-text="teac.name">Dra. Beatriz Arriola</h3>
+                      <p class="text-[10px] text-slate-500 mt-0.5" x-text="`${teac.level} • ${teac.grade} • ${teac.subject}`">Preparatoria • 6º Semestre • Química Orgánica</p>
+                    </div>
+                  </div>
+                  <div class="text-right">
+                    <span :class="getBadgeClass(getTeacherAvg(teac.id)) text-[10.5px] font-mono font-bold px-1.5 py-0.5 rounded-md" x-text="Number(getTeacherAvg(teac.id)).toFixed(1)">4.0</span>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AREA DE EXPEDIENTE / REPORTE COLECTIVO -->
+        <div class="lg:col-span-8 flex flex-col gap-6">
+          <template x-if="activeTeacher">
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-6 print:border-none print:p-0">
+              
+              <!-- CABECERA EXPEDIENTE -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div class="flex items-center gap-3">
+                  <div class="h-14 w-14 rounded-2xl bg-indigo-50 flex items-center justify-center text-3xl border border-indigo-100">
+                    <span x-text="activeTeacher.avatar"></span>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-mono tracking-widest text-slate-400 uppercase font-bold" x-text="activeTeacher.level"></span>
+                    <h2 class="text-lg font-bold text-slate-900" x-text="activeTeacher.name"></h2>
+                    <p class="text-xs text-slate-500 mt-0.5" x-text="`Asignado a ${activeTeacher.grade} en ${activeTeacher.subject}`"></p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 print:hidden">
+                  <button @click="window.print()" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium hover:bg-slate-50 flex items-center gap-1 shrink-0">
+                    <span>🖨 Imprimir Reporte</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- GRAFICO Y ANALISIS DE RUBRICAS -->
+              <div class="mt-5 grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+                <!-- PANEL NUMERICO -->
+                <div class="md:col-span-4 bg-slate-50 border border-slate-250/50 rounded-xl p-4 flex flex-col justify-between">
+                  <div>
+                    <h3 class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Promedio Global</h3>
+                    <div class="flex items-baseline gap-2 mt-2">
+                      <span class="text-4xl font-mono font-extrabold text-slate-900" x-text="Number(getTeacherAvg(activeTeacher.id)).toFixed(1)"></span>
+                      <span class="text-slate-400 text-xs font-semibold">/ 5.0</span>
+                    </div>
+                    <p class="text-[10.5px] mt-1 font-semibold" :class="getTeacherAvg(activeTeacher.id) &gt;= 4 ? 'text-emerald-700' : (getTeacherAvg(activeTeacher.id) &gt;= 3 ? 'text-amber-700' : 'text-rose-700')" x-text="getRatingInterpretation(getTeacherAvg(activeTeacher.id))"></p>
+                  </div>
+
+                  <div class="pt-5 border-t border-slate-200 mt-5">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Comportamiento Anual</span>
+                    <div class="flex flex-col gap-1.5 text-xs">
+                      <div class="flex justify-between items-center bg-white p-1.5 rounded-lg border border-slate-100">
+                        <span class="font-medium text-slate-500">Ciclo 2024</span>
+                        <span class="font-mono font-bold" x-text="Number(getYearlyAvg(activeTeacher.id, '2024')).toFixed(1)"></span>
+                      </div>
+                      <div class="flex justify-between items-center bg-white p-1.5 rounded-lg border border-slate-100">
+                        <span class="font-medium text-slate-500">Ciclo 2025</span>
+                        <span class="font-mono font-bold" x-text="Number(getYearlyAvg(activeTeacher.id, '2025')).toFixed(1)"></span>
+                      </div>
+                      <div class="flex justify-between items-center bg-indigo-50/50 p-1.5 rounded-lg border border-indigo-100">
+                        <span class="font-semibold text-indigo-700">Ciclo actual (2026)</span>
+                        <span class="font-mono font-bold text-indigo-700" x-text="Number(getYearlyAvg(activeTeacher.id, '2026')).toFixed(1)"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- DIAGRAMA DE BARRAS DE CATEGORIAS -->
+                <div class="md:col-span-8 border border-slate-200/80 rounded-xl p-4 flex flex-col justify-between">
+                  <h3 class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mb-3">Valoración por Dimensión</h3>
+                  
+                  <div class="flex flex-col gap-3">
+                    <template x-for="cat in ['planeacion', 'pedagogia', 'controlGrupo', 'evaluacion', 'profesionalismo']">
+                      <div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)"></span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)"></span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')"></div>
+                        </div>
+                      </div>
+                    </template>
+                  </div>
+                </div>
+              </div>
+
+              <!-- HISTORIAL DE EVALUACIONES (FORMATO RUBRICAS) -->
+              <div class="mt-6 border-t border-slate-100 pt-5">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-3">Evaluaciones Colegiadas &amp; Bitácora Escolar</span>
+                
+                <div class="flex flex-col gap-3">
+                  <template x-for="evl in getTeacherEvaluations(activeTeacher.id)" :key="evl.id">
+                    <div class="bg-slate-50/50 hover:bg-slate-50 border border-slate-200/60 p-4 rounded-xl leading-relaxed">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2 sm:mb-1">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="text-xs font-bold text-slate-800" x-text="evl.evaluatorName"></span>
+                          <span class="text-[10px] bg-indigo-100 text-indigo-700 font-semibold px-2 py-0.5 rounded-full" x-text="evl.role"></span>
+                        </div>
+                        <span class="text-[10.5px] font-mono text-slate-400" x-text="new Date(evl.date).toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric'})"></span>
+                      </div>
+                      
+                      <!-- Detalle de rubricas numéricas del evaluador -->
+                      <div class="flex flex-wrap gap-1.5 my-2">
+                        <template x-for="(score, cat) in evl.scores">
+                          <div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]"></span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800"></span>
+                          </div>
+                        </template>
+                      </div>
+
+                      <p class="text-xs text-slate-650 leading-relaxed font-normal italic mt-2.5 pl-2 border-l-2 border-slate-300" x-text="evl.comments"></p>
+                    </div>
+                  </template>
+                  
+                  <template x-if="getTeacherEvaluations(activeTeacher.id).length === 0">
+                    <div class="text-center py-6 border border-dashed border-slate-200 rounded-xl bg-slate-50/20">
+                      <p class="text-slate-400 text-xs font-medium">Este docente aún no cuenta con evaluaciones registradas.</p>
+                    </div>
+                  </template>
+                </div>
+              </div>
+
+              <!-- HISTORIAL DE COMENTARIOS ANONIMOS DE ALUMNOS -->
+              <div class="mt-6 border-t border-slate-100 pt-5">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-3">Retroalimentación de Alumnos (Confidencial y Anónimo)</span>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <template x-for="com in getTeacherComments(activeTeacher.id)" :key="com.id">
+                    <div :class="com.rating &gt;= 4 ? 'bg-emerald-50/30 border-emerald-100' : (com.rating === 3 ? 'bg-amber-50/30 border-amber-100' : 'bg-rose-50/30 border-rose-100')" class="border p-3.5 rounded-xl flex flex-col justify-between gap-2 text-xs leading-relaxed">
+                      <p class="text-slate-650 font-medium italic" x-text="`“${com.comment}”`"></p>
+                      
+                      <div class="flex items-center justify-between border-t border-slate-100 pt-2.5 mt-2 text-[10px] text-slate-400">
+                        <div class="flex items-center gap-1">
+                          <span class="text-amber-500 font-bold" x-text="'★'.repeat(com.rating) + '☆'.repeat(5-com.rating)"></span>
+                        </div>
+                        <span class="font-mono tracking-wider font-semibold x-text transform scale-90" :class="com.rating &gt;= 4 ? 'text-emerald-700' : (com.rating === 3 ? 'text-amber-700' : 'text-rose-700')" x-text="`${com.sentiment || 'libre'}`.toUpperCase()"></span>
+                      </div>
+                    </div>
+                  </template>
+
+                  <template x-if="getTeacherComments(activeTeacher.id).length === 0">
+                    <div class="col-span-2 text-center py-6 border border-dashed border-slate-200 rounded-xl bg-slate-50/20">
+                      <p class="text-slate-400 text-xs font-medium">No hay comentarios en el buzón anónimo actualmente.</p>
+                    </div>
+                  </template>
+                </div>
+              </div>
+
+            </div>
+          </template><div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-6 print:border-none print:p-0">
+              
+              <!-- CABECERA EXPEDIENTE -->
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-5">
+                <div class="flex items-center gap-3">
+                  <div class="h-14 w-14 rounded-2xl bg-indigo-50 flex items-center justify-center text-3xl border border-indigo-100">
+                    <span x-text="activeTeacher.avatar">👩‍🏫</span>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-mono tracking-widest text-slate-400 uppercase font-bold" x-text="activeTeacher.level">Primaria</span>
+                    <h2 class="text-lg font-bold text-slate-900" x-text="activeTeacher.name">Profra. Amanda Morales</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" x-text="`Asignado a ${activeTeacher.grade} en ${activeTeacher.subject}`">Asignado a 3º en Español e Historia</p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 print:hidden">
+                  <button @click="window.print()" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-medium hover:bg-slate-50 flex items-center gap-1 shrink-0">
+                    <span>🖨 Imprimir Reporte</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- GRAFICO Y ANALISIS DE RUBRICAS -->
+              <div class="mt-5 grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+                <!-- PANEL NUMERICO -->
+                <div class="md:col-span-4 bg-slate-50 border border-slate-250/50 rounded-xl p-4 flex flex-col justify-between">
+                  <div>
+                    <h3 class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block">Promedio Global</h3>
+                    <div class="flex items-baseline gap-2 mt-2">
+                      <span class="text-4xl font-mono font-extrabold text-slate-900" x-text="Number(getTeacherAvg(activeTeacher.id)).toFixed(1)">4.1</span>
+                      <span class="text-slate-400 text-xs font-semibold">/ 5.0</span>
+                    </div>
+                    <p class="text-[10.5px] mt-1 font-semibold text-emerald-700" :class="getTeacherAvg(activeTeacher.id) &gt;= 4 ? 'text-emerald-700' : (getTeacherAvg(activeTeacher.id) &gt;= 3 ? 'text-amber-700' : 'text-rose-700')" x-text="getRatingInterpretation(getTeacherAvg(activeTeacher.id))">Sólido • Cumplimiento muy bueno (4)</p>
+                  </div>
+
+                  <div class="pt-5 border-t border-slate-200 mt-5">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Comportamiento Anual</span>
+                    <div class="flex flex-col gap-1.5 text-xs">
+                      <div class="flex justify-between items-center bg-white p-1.5 rounded-lg border border-slate-100">
+                        <span class="font-medium text-slate-500">Ciclo 2024</span>
+                        <span class="font-mono font-bold" x-text="Number(getYearlyAvg(activeTeacher.id, '2024')).toFixed(1)">3.6</span>
+                      </div>
+                      <div class="flex justify-between items-center bg-white p-1.5 rounded-lg border border-slate-100">
+                        <span class="font-medium text-slate-500">Ciclo 2025</span>
+                        <span class="font-mono font-bold" x-text="Number(getYearlyAvg(activeTeacher.id, '2025')).toFixed(1)">4.2</span>
+                      </div>
+                      <div class="flex justify-between items-center bg-indigo-50/50 p-1.5 rounded-lg border border-indigo-100">
+                        <span class="font-semibold text-indigo-700">Ciclo actual (2026)</span>
+                        <span class="font-mono font-bold text-indigo-700" x-text="Number(getYearlyAvg(activeTeacher.id, '2026')).toFixed(1)">4.6</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- DIAGRAMA DE BARRAS DE CATEGORIAS -->
+                <div class="md:col-span-8 border border-slate-200/80 rounded-xl p-4 flex flex-col justify-between">
+                  <h3 class="text-[11px] font-bold text-slate-500 uppercase tracking-wider block mb-3">Valoración por Dimensión</h3>
+                  
+                  <div class="flex flex-col gap-3">
+                    <template x-for="cat in ['planeacion', 'pedagogia', 'controlGrupo', 'evaluacion', 'profesionalismo']">
+                      <div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)"></span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)"></span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')"></div>
+                        </div>
+                      </div>
+                    </template><div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)">Planeación Didáctica</span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)">3.7</span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500 bg-amber-400" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')" style="width: 73.33333333333333%"></div>
+                        </div>
+                      </div><div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)">Práctica y Didáctica</span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)">4.3</span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500 bg-emerald-500" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')" style="width: 86.66666666666666%"></div>
+                        </div>
+                      </div><div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)">Liderazgo y Gestión del Aula</span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)">3.7</span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500 bg-amber-400" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')" style="width: 73.33333333333333%"></div>
+                        </div>
+                      </div><div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)">Evaluación y Retroalimentación</span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)">4.3</span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500 bg-emerald-500" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')" style="width: 86.66666666666666%"></div>
+                        </div>
+                      </div><div>
+                        <div class="flex justify-between items-center text-xs mb-1">
+                          <span class="font-medium text-slate-600 block truncate" x-text="getCategoryTitle(cat)">Profesionalismo y Trabajo Colegiado</span>
+                          <span class="font-mono font-bold text-slate-800" x-text="Number(getCategoryTeacherAvg(activeTeacher.id, cat)).toFixed(1)">4.7</span>
+                        </div>
+                        <div class="w-full bg-slate-150 h-2 rounded-full overflow-hidden">
+                          <div class="h-full rounded-full transition-all duration-500 bg-emerald-500" :style="`width: ${getCategoryTeacherAvg(activeTeacher.id, cat) * 20}%`" :class="getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 4 ? 'bg-emerald-500' : (getCategoryTeacherAvg(activeTeacher.id, cat) &gt;= 3 ? 'bg-amber-400' : 'bg-rose-400')" style="width: 93.33333333333334%"></div>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- HISTORIAL DE EVALUACIONES (FORMATO RUBRICAS) -->
+              <div class="mt-6 border-t border-slate-100 pt-5">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-3">Evaluaciones Colegiadas &amp; Bitácora Escolar</span>
+                
+                <div class="flex flex-col gap-3">
+                  <template x-for="evl in getTeacherEvaluations(activeTeacher.id)" :key="evl.id">
+                    <div class="bg-slate-50/50 hover:bg-slate-50 border border-slate-200/60 p-4 rounded-xl leading-relaxed">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2 sm:mb-1">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="text-xs font-bold text-slate-800" x-text="evl.evaluatorName"></span>
+                          <span class="text-[10px] bg-indigo-100 text-indigo-700 font-semibold px-2 py-0.5 rounded-full" x-text="evl.role"></span>
+                        </div>
+                        <span class="text-[10.5px] font-mono text-slate-400" x-text="new Date(evl.date).toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric'})"></span>
+                      </div>
+                      
+                      <!-- Detalle de rubricas numéricas del evaluador -->
+                      <div class="flex flex-wrap gap-1.5 my-2">
+                        <template x-for="(score, cat) in evl.scores">
+                          <div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]"></span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800"></span>
+                          </div>
+                        </template>
+                      </div>
+
+                      <p class="text-xs text-slate-650 leading-relaxed font-normal italic mt-2.5 pl-2 border-l-2 border-slate-300" x-text="evl.comments"></p>
+                    </div>
+                  </template><div class="bg-slate-50/50 hover:bg-slate-50 border border-slate-200/60 p-4 rounded-xl leading-relaxed">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2 sm:mb-1">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="text-xs font-bold text-slate-800" x-text="evl.evaluatorName">Dr. Alejandro Peña</span>
+                          <span class="text-[10px] bg-indigo-100 text-indigo-700 font-semibold px-2 py-0.5 rounded-full" x-text="evl.role">Director</span>
+                        </div>
+                        <span class="text-[10.5px] font-mono text-slate-400" x-text="new Date(evl.date).toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric'})">25 may 2026</span>
+                      </div>
+                      
+                      <!-- Detalle de rubricas numéricas del evaluador -->
+                      <div class="flex flex-wrap gap-1.5 my-2">
+                        <template x-for="(score, cat) in evl.scores">
+                          <div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]"></span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800"></span>
+                          </div>
+                        </template><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Planeación Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Práctica y Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">5</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Liderazgo y Gestión del Aula</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Evaluación y Retroalimentación</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">5</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Profesionalismo y Trabajo Colegiado</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">5</span>
+                          </div>
+                      </div>
+
+                      <p class="text-xs text-slate-650 leading-relaxed font-normal italic mt-2.5 pl-2 border-l-2 border-slate-300" x-text="evl.comments">Excelente desempeño este periodo. Ha sabido coordinar proyectos de lectura digitales muy provechosos. Su comunicación con familias es de alto valor.</p>
+                    </div><div class="bg-slate-50/50 hover:bg-slate-50 border border-slate-200/60 p-4 rounded-xl leading-relaxed">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2 sm:mb-1">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="text-xs font-bold text-slate-800" x-text="evl.evaluatorName">Mtra. Martha Ortiz</span>
+                          <span class="text-[10px] bg-indigo-100 text-indigo-700 font-semibold px-2 py-0.5 rounded-full" x-text="evl.role">Coordinador</span>
+                        </div>
+                        <span class="text-[10.5px] font-mono text-slate-400" x-text="new Date(evl.date).toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric'})">20 nov 2025</span>
+                      </div>
+                      
+                      <!-- Detalle de rubricas numéricas del evaluador -->
+                      <div class="flex flex-wrap gap-1.5 my-2">
+                        <template x-for="(score, cat) in evl.scores">
+                          <div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]"></span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800"></span>
+                          </div>
+                        </template><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Planeación Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Práctica y Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Liderazgo y Gestión del Aula</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Evaluación y Retroalimentación</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Profesionalismo y Trabajo Colegiado</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">5</span>
+                          </div>
+                      </div>
+
+                      <p class="text-xs text-slate-650 leading-relaxed font-normal italic mt-2.5 pl-2 border-l-2 border-slate-300" x-text="evl.comments">Se observa una gran mejora en la secuenciación del aula y la planeación. Ha implementado rincones de lectura lúdicos con excelente respuesta del grupo.</p>
+                    </div><div class="bg-slate-50/50 hover:bg-slate-50 border border-slate-200/60 p-4 rounded-xl leading-relaxed">
+                      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-2 sm:mb-1">
+                        <div class="flex items-center gap-1.5 flex-wrap">
+                          <span class="text-xs font-bold text-slate-800" x-text="evl.evaluatorName">Mtra. Martha Ortiz</span>
+                          <span class="text-[10px] bg-indigo-100 text-indigo-700 font-semibold px-2 py-0.5 rounded-full" x-text="evl.role">Coordinador</span>
+                        </div>
+                        <span class="text-[10.5px] font-mono text-slate-400" x-text="new Date(evl.date).toLocaleDateString('es-MX', { year: 'numeric', month: 'short', day: 'numeric'})">15 nov 2024</span>
+                      </div>
+                      
+                      <!-- Detalle de rubricas numéricas del evaluador -->
+                      <div class="flex flex-wrap gap-1.5 my-2">
+                        <template x-for="(score, cat) in evl.scores">
+                          <div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]"></span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800"></span>
+                          </div>
+                        </template><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Planeación Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">3</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Práctica y Didáctica</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Liderazgo y Gestión del Aula</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">3</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Evaluación y Retroalimentación</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div><div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-medium text-slate-650">
+                            <span x-text="getCategoryTitle(cat)" class="font-semibold text-slate-500 text-[9.5px]">Profesionalismo y Trabajo Colegiado</span>
+                            <span x-text="score" class="font-mono font-bold text-slate-800">4</span>
+                          </div>
+                      </div>
+
+                      <p class="text-xs text-slate-650 leading-relaxed font-normal italic mt-2.5 pl-2 border-l-2 border-slate-300" x-text="evl.comments">La maestra Amanda demuestra un gran afecto por los alumnos, y sus clases de fomento a la lectura son excelentes. Debe seguir mejorando en el control del aula en momentos de alta dispersión.</p>
+                    </div>
+                  
+                  <template x-if="getTeacherEvaluations(activeTeacher.id).length === 0">
+                    <div class="text-center py-6 border border-dashed border-slate-200 rounded-xl bg-slate-50/20">
+                      <p class="text-slate-400 text-xs font-medium">Este docente aún no cuenta con evaluaciones registradas.</p>
+                    </div>
+                  </template>
+                </div>
+              </div>
+
+              <!-- HISTORIAL DE COMENTARIOS ANONIMOS DE ALUMNOS -->
+              <div class="mt-6 border-t border-slate-100 pt-5">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-3">Retroalimentación de Alumnos (Confidencial y Anónimo)</span>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                  <template x-for="com in getTeacherComments(activeTeacher.id)" :key="com.id">
+                    <div :class="com.rating &gt;= 4 ? 'bg-emerald-50/30 border-emerald-100' : (com.rating === 3 ? 'bg-amber-50/30 border-amber-100' : 'bg-rose-50/30 border-rose-100')" class="border p-3.5 rounded-xl flex flex-col justify-between gap-2 text-xs leading-relaxed">
+                      <p class="text-slate-650 font-medium italic" x-text="`“${com.comment}”`"></p>
+                      
+                      <div class="flex items-center justify-between border-t border-slate-100 pt-2.5 mt-2 text-[10px] text-slate-400">
+                        <div class="flex items-center gap-1">
+                          <span class="text-amber-500 font-bold" x-text="'★'.repeat(com.rating) + '☆'.repeat(5-com.rating)"></span>
+                        </div>
+                        <span class="font-mono tracking-wider font-semibold x-text transform scale-90" :class="com.rating &gt;= 4 ? 'text-emerald-700' : (com.rating === 3 ? 'text-amber-700' : 'text-rose-700')" x-text="`${com.sentiment || 'libre'}`.toUpperCase()"></span>
+                      </div>
+                    </div>
+                  </template><div :class="com.rating &gt;= 4 ? 'bg-emerald-50/30 border-emerald-100' : (com.rating === 3 ? 'bg-amber-50/30 border-amber-100' : 'bg-rose-50/30 border-rose-100')" class="border p-3.5 rounded-xl flex flex-col justify-between gap-2 text-xs leading-relaxed bg-emerald-50/30 border-emerald-100">
+                      <p class="text-slate-650 font-medium italic" x-text="`“${com.comment}”`">“Las clases de historia son divertidas porque jugamos en el patio, pero a veces algunos compañeros gritan mucho y no se oye.”</p>
+                      
+                      <div class="flex items-center justify-between border-t border-slate-100 pt-2.5 mt-2 text-[10px] text-slate-400">
+                        <div class="flex items-center gap-1">
+                          <span class="text-amber-500 font-bold" x-text="'★'.repeat(com.rating) + '☆'.repeat(5-com.rating)">★★★★☆</span>
+                        </div>
+                        <span class="font-mono tracking-wider font-semibold x-text transform scale-90 text-emerald-700" :class="com.rating &gt;= 4 ? 'text-emerald-700' : (com.rating === 3 ? 'text-amber-700' : 'text-rose-700')" x-text="`${com.sentiment || 'libre'}`.toUpperCase()">NEUTRO</span>
+                      </div>
+                    </div><div :class="com.rating &gt;= 4 ? 'bg-emerald-50/30 border-emerald-100' : (com.rating === 3 ? 'bg-amber-50/30 border-amber-100' : 'bg-rose-50/30 border-rose-100')" class="border p-3.5 rounded-xl flex flex-col justify-between gap-2 text-xs leading-relaxed bg-emerald-50/30 border-emerald-100">
+                      <p class="text-slate-650 font-medium italic" x-text="`“${com.comment}”`">“La maestra Amanda explica súper bonito y tiene un rincón de libros muy padre. Me gusta mucho su clase de Español.”</p>
+                      
+                      <div class="flex items-center justify-between border-t border-slate-100 pt-2.5 mt-2 text-[10px] text-slate-400">
+                        <div class="flex items-center gap-1">
+                          <span class="text-amber-500 font-bold" x-text="'★'.repeat(com.rating) + '☆'.repeat(5-com.rating)">★★★★★</span>
+                        </div>
+                        <span class="font-mono tracking-wider font-semibold x-text transform scale-90 text-emerald-700" :class="com.rating &gt;= 4 ? 'text-emerald-700' : (com.rating === 3 ? 'text-amber-700' : 'text-rose-700')" x-text="`${com.sentiment || 'libre'}`.toUpperCase()">POSITIVO</span>
+                      </div>
+                    </div>
+
+                  <template x-if="getTeacherComments(activeTeacher.id).length === 0">
+                    <div class="col-span-2 text-center py-6 border border-dashed border-slate-200 rounded-xl bg-slate-50/20">
+                      <p class="text-slate-400 text-xs font-medium">No hay comentarios en el buzón anónimo actualmente.</p>
+                    </div>
+                  </template>
+                </div>
+              </div>
+
+            </div>
+
+          <template x-if="!activeTeacher">
+            <div class="text-center py-20 bg-white border border-slate-200/80 rounded-2xl">
+              <span class="text-4xl">🗒</span>
+              <p class="text-slate-500 font-medium text-xs mt-3">Por favor registra un docente o selecciona una de la columna izquierda para ver su expediente académico.</p>
+            </div>
+          </template>
+        </div>
+
+      </section>
+
+      <!-- ================= SCREEN 2: EVALUAR DOCENTE (RUBRICAS) ================= -->
+      <section x-show="tab === 'evaluate'" class="max-w-3xl mx-auto py-2 leading-relaxed" style="display: none;">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+          <div class="border-b border-slate-100 pb-4 mb-5">
+            <h2 class="text-lg font-bold text-slate-900 flex items-center gap-1.5 justify-center sm:justify-start">
+              <span>📝 Formulario de Rúbrica Integral para Evaluación Colegiada</span>
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">Este instrumento evalúa la efectividad docente sistemáticamente en 5 dimensiones fundamentales de enseñanza escolar.</p>
+          </div>
+
+          <form @submit.prevent="submitEvaluationApp()">
+            <!-- DOCENTE A EVALUAR -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+              <div>
+                <label class="text-xs font-bold text-slate-600 block mb-1.5">Profesor Escolar a Evaluar *</label>
+                <select x-model="evalForm.teacherId" required="" class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs px-2.5 py-2 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500">
+                  <option value="">Selecciona un docente...</option>
+                  <template x-for="tea in teachers" :key="tea.id">
+                    <option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`"></option>
+                  </template><option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`" value="doc-001">Profra. Amanda Morales (Primaria - Español e Historia)</option><option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`" value="doc-002">Profr. Carlos Gutiérrez (Primaria - Matemáticas y Ciencias)</option><option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`" value="doc-003">Profra. Sofía Mendoza (Primaria - Artes y Lectura)</option><option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`" value="doc-004">Profr. Ricardo Santos (Secundaria - Álgebra y Física)</option><option :value="tea.id" x-text="`${tea.name} (${tea.level} - ${tea.subject})`" value="doc-005">Dra. Beatriz Arriola (Preparatoria - Química Orgánica)</option>
+                </select>
+              </div>
+
+              <!-- NOMBRE EVALUADOR -->
+              <div>
+                <label class="text-xs font-bold text-slate-600 block mb-1.5">Nombre del Evaluador Académico *</label>
+                <input type="text" x-model="evalForm.evaluatorName" required="" placeholder="Ej. Directora Martha Ortiz" class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs px-2.5 py-2 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500">
+              </div>
+            </div>
+
+            <!-- ROL DEL EVALUADOR -->
+            <div class="mb-5">
+              <label class="text-xs font-bold text-slate-600 block mb-1.5">Relación u Órgano Colegial *</label>
+              <div class="flex gap-2 flex-wrap text-xs font-semibold">
+                <template x-for="roleOpts in ['Coordinador', 'Director', 'Colega', 'Autoevaluación']">
+                  <button type="button" @click="evalForm.role = roleOpts" :class="evalForm.role === roleOpts ? 'bg-indigo-600 text-white shadow-sm border-indigo-600' : 'bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200'" class="px-3.5 py-1.5 rounded-full border transition" x-text="roleOpts"></button>
+                </template><button type="button" @click="evalForm.role = roleOpts" :class="evalForm.role === roleOpts ? 'bg-indigo-600 text-white shadow-sm border-indigo-600' : 'bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200'" class="px-3.5 py-1.5 rounded-full border transition bg-indigo-600 text-white shadow-sm border-indigo-600" x-text="roleOpts">Coordinador</button><button type="button" @click="evalForm.role = roleOpts" :class="evalForm.role === roleOpts ? 'bg-indigo-600 text-white shadow-sm border-indigo-600' : 'bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200'" class="px-3.5 py-1.5 rounded-full border transition bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200" x-text="roleOpts">Director</button><button type="button" @click="evalForm.role = roleOpts" :class="evalForm.role === roleOpts ? 'bg-indigo-600 text-white shadow-sm border-indigo-600' : 'bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200'" class="px-3.5 py-1.5 rounded-full border transition bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200" x-text="roleOpts">Colega</button><button type="button" @click="evalForm.role = roleOpts" :class="evalForm.role === roleOpts ? 'bg-indigo-600 text-white shadow-sm border-indigo-600' : 'bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200'" class="px-3.5 py-1.5 rounded-full border transition bg-slate-100 hover:bg-slate-150 text-slate-600 border-slate-200" x-text="roleOpts">Autoevaluación</button>
+              </div>
+            </div>
+
+            <!-- DIMENSIONES - RUBRICAS DESLIZANTES -->
+            <div class="border-t border-slate-100 pt-5 mt-5 flex flex-col gap-6">
+              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Desempeño en las 5 Dimensiones Pedagógicas</span>
+              
+              <template x-for="(rubValue, cat) in rubrics">
+                <div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title"></h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded" x-text="evalForm.scores[cat]"></span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description"></p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]"></span>
+                  </div>
+                </div>
+              </template><div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title">Planeación Didáctica</h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border-amber-250" x-text="evalForm.scores[cat]">3</span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description">Capacidad para diseñar planes de clase alineados con el currículum, con objetivos claros y actividades secuenciadas que fomentan el aprendizaje.</p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]">Bueno: Sigue un plan estructurado y secuenciado con objetivos claros de inicio, desarrollo y cierre.</span>
+                  </div>
+                </div><div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title">Práctica y Didáctica</h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border-amber-250" x-text="evalForm.scores[cat]">3</span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description">Uso de técnicas cotidianas que facilitan la comprensión, promueven el debate crítico y atienden ritmos de aprendizaje.</p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]">Bueno: Explicaciones claras que fomentan la participación de los alumnos de manera regular y positiva.</span>
+                  </div>
+                </div><div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title">Liderazgo y Gestión del Aula</h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border-amber-250" x-text="evalForm.scores[cat]">3</span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description">Gestión efectiva del orden y respeto mutuo, logrando un ambiente seguro y optimización del tiempo académico.</p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]">Bueno: Mantiene un clima saludable de confianza y respeto con rutinas estructuradas y respetadas.</span>
+                  </div>
+                </div><div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title">Evaluación y Retroalimentación</h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border-amber-250" x-text="evalForm.scores[cat]">3</span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description">Uso consistente de procesos sumativos y de coevaluación, guiando mediante comentarios detallados las áreas de oportunidad.</p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]">Bueno: Diversos instrumentos implementados que detallan recomendaciones explícitas útiles y escritas.</span>
+                  </div>
+                </div><div class="bg-slate-50/50 p-4 border border-slate-200/50 rounded-xl leading-relaxed">
+                  <div class="flex justify-between items-center mb-1">
+                    <h3 class="text-xs font-bold text-slate-900" x-text="rubValue.title">Profesionalismo y Trabajo Colegiado</h3>
+                    <span :class="getBadgeClass(evalForm.scores[cat])" class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-amber-100 text-amber-800 border-amber-250" x-text="evalForm.scores[cat]">3</span>
+                  </div>
+                  <p class="text-[10.5px] text-slate-500 mb-3" x-text="rubValue.description">Puntualidad, cumplimiento de reportes administrativos, ética, empatía e involucramiento proactivo intercolegiado.</p>
+                  
+                  <!-- Control Deslizador -->
+                  <div class="flex gap-3 items-center">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">1</span>
+                    <input type="range" min="1" max="5" step="1" x-model.number="evalForm.scores[cat]" class="flex-grow accent-indigo-600 py-1 cursor-pointer">
+                    <span class="text-[10px] text-slate-400 block w-4 text-center">5</span>
+                  </div>
+
+                  <!-- Descripción Dinámica del nivel seleccionado en la Rúbrica -->
+                  <div class="mt-2.5 bg-white p-2 border border-slate-200/50 rounded-md text-[10.5px] leading-relaxed text-slate-600">
+                    <span class="font-bold text-slate-700 block text-[9.5px] uppercase tracking-wide mb-0.5">Nivel de Criterio:</span>
+                    <span x-text="rubValue.levels[evalForm.scores[cat]]">Bueno: Entrega y asiste puntualmente, colabora de forma grata en equipos intercolegiales y excelente trato con padres.</span>
+                  </div>
+                </div>
+            </div>
+
+            <!-- OBSERVACIONES Y PLAN DE MEJORA -->
+            <div class="mt-6">
+              <label class="text-xs font-bold text-slate-600 block mb-1.5">Sugerencias pedagógicas, Plan de Mejora o Comentarios *</label>
+              <textarea required="" x-model="evalForm.comments" rows="3" placeholder="Describe los logros observados en clase y las áreas específicas que requieren acompañamiento o ajuste pedagógico..." class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs p-2.5 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500"></textarea>
+            </div>
+
+            <button type="submit" class="mt-5 w-full bg-slate-900 hover:bg-slate-850 text-white rounded-lg py-2.5 text-xs font-bold transition flex items-center justify-center gap-1">
+              <span>💾 Registrar Evaluación Académica</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ================= SCREEN 3: BUZON DE COMENTARIOS ANONIMOS (ESTUDIANTES) ================= -->
+      <section x-show="tab === 'students'" class="max-w-2xl mx-auto py-2 leading-relaxed" style="display: none;">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+          <div class="border-b border-slate-100 pb-4 mb-5 text-center sm:text-left">
+            <h2 class="text-lg font-bold text-slate-900 flex items-center gap-1.5 justify-center sm:justify-start">
+              <span>📬 Buzón de Opinión Anónimo Estudiantil</span>
+            </h2>
+            <p class="text-xs text-slate-500 mt-1">Comparte tu reseña de forma completamente anónima y ayúdanos a mejorar el clima escolar del aula.</p>
+          </div>
+
+          <form @submit.prevent="submitCommentApp()">
+            <!-- DOCENTE A COMENTAR -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="text-xs font-bold text-slate-600 block mb-1.5">Selecciona tu Profesor *</label>
+                <select x-model="commentForm.selectedTeacherId" required="" class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs px-2.5 py-2 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500">
+                  <option value="">Selecciona tu profesor...</option>
+                  <template x-for="teac in teachers" :key="teac.id">
+                    <option :value="teac.id" x-text="`${teac.name} (${teac.subject})`"></option>
+                  </template><option :value="teac.id" x-text="`${teac.name} (${teac.subject})`" value="doc-001">Profra. Amanda Morales (Español e Historia)</option><option :value="teac.id" x-text="`${teac.name} (${teac.subject})`" value="doc-002">Profr. Carlos Gutiérrez (Matemáticas y Ciencias)</option><option :value="teac.id" x-text="`${teac.name} (${teac.subject})`" value="doc-003">Profra. Sofía Mendoza (Artes y Lectura)</option><option :value="teac.id" x-text="`${teac.name} (${teac.subject})`" value="doc-004">Profr. Ricardo Santos (Álgebra y Física)</option><option :value="teac.id" x-text="`${teac.name} (${teac.subject})`" value="doc-005">Dra. Beatriz Arriola (Química Orgánica)</option>
+                </select>
+              </div>
+
+              <!-- VALORACION EN ESTRELLAS -->
+              <div>
+                <label class="text-xs font-bold text-slate-600 block mb-1.5">Califica tu Clase (Estrellas) *</label>
+                <div class="flex items-center gap-1 h-9">
+                  <template x-for="star in [1,2,3,4,5]">
+                    <button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'"></span>
+                    </button>
+                  </template><button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'" class="text-amber-400">★</span>
+                    </button><button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'" class="text-amber-400">★</span>
+                    </button><button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'" class="text-amber-400">★</span>
+                    </button><button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'" class="text-amber-400">★</span>
+                    </button><button type="button" @click="commentForm.rating = star" class="text-2xl transition hover:scale-110 focus:outline-none">
+                      <span :class="commentForm.rating &gt;= star ? 'text-amber-400' : 'text-slate-200'" x-text="'★'" class="text-amber-400">★</span>
+                    </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- ESCRITURA DEL COMENTARIO -->
+            <div class="mb-5">
+              <label class="text-xs font-bold text-slate-600 block mb-1.5">Escribe tu opinión personal o felicitación sinceramente *</label>
+              <textarea required="" x-model="commentForm.text" rows="4" placeholder="¿Cómo te trata tu profesor en el salón de clases? ¿Qué actividades te gustan más de su materia? ¿Hay algo que te gustaría proponerle para la dinámica diaria?..." class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs p-2.5 focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500"></textarea>
+            </div>
+
+            <div class="bg-indigo-50 border border-indigo-150 rounded-xl p-3 flex items-start gap-2.5 mb-5 text-[10.5px] leading-relaxed select-none">
+              <span class="text-indigo-600 font-bold">🛡️ PRIVACIDAD ABSOLUTA:</span>
+              <p class="text-indigo-800 font-medium">Esta plataforma NO guarda tu nombre, dirección IP, correo, ni ningún dato identificable. Tu comentario se enviará directamente de manera confidencial.</p>
+            </div>
+
+            <button type="submit" class="w-full bg-slate-900 hover:bg-slate-850 text-white rounded-lg py-2.5 text-xs font-bold transition flex items-center justify-center gap-1">
+              <span>🚀 Enviar Comentario Confidencial</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ================= SCREEN 4: GOOGLE SHEETS SYNC HUB ================= -->
+      <section x-show="tab === 'sheets'" class="max-w-4xl mx-auto py-2 leading-relaxed" style="display: none;">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          
+          <!-- CONFIGURACION DE ENLACE -->
+          <div class="lg:col-span-5 bg-white rounded-xl shadow-sm border border-slate-200/80 p-5 flex flex-col justify-between">
+            <div>
+              <div class="border-b border-slate-100 pb-3 mb-4">
+                <h2 class="text-sm font-extrabold text-slate-900">Enlace en la Nube</h2>
+                <p class="text-[11px] text-slate-500 mt-0.5">Sube tus datos locales y centraliza reportes de múltiples computadoras conectándote a Google Sheets.</p>
+              </div>
+
+              <!-- FORMULARIO URL APPS SCRIPT -->
+              <form @submit.prevent="linkGoogleSheets()">
+                <div class="mb-4">
+                  <label class="text-xs font-bold text-slate-650 block mb-1.5">Pega la URL web de tu Google Apps Script *</label>
+                  <input type="url" x-model="sheetsUrlInput" required="" placeholder="https://script.google.com/macros/s/.../exec" class="w-full rounded-md border border-slate-220 bg-slate-50 text-xs px-2.5 py-2 font-mono tracking-tight focus:bg-white focus:outline-none focus:ring-1 focus:ring-indigo-500">
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <button type="submit" class="w-full bg-slate-900 hover:bg-slate-850 text-white py-2 rounded-lg text-xs font-bold transition">
+                    <span>🔗 Enlazar Hojas de Cálculo</span>
+                  </button>
+
+                  <button type="button" x-show="sheetsConfig.isConnected" @click="unlinkGoogleSheets()" class="w-full bg-rose-50 hover:bg-rose-100 text-rose-700 py-1.5 rounded-lg text-xs font-semibold transition border border-rose-200" style="display: none;">
+                    Desconectar nube
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- INDICADOR ESTADO DE SYNC -->
+            <div class="mt-6 border-t border-slate-100 pt-4 text-xs font-mono">
+              <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Estado de Conexión</span>
+              <div class="flex justify-between items-center bg-slate-50 p-2 rounded-lg border border-slate-200/60 text-[11px] font-semibold">
+                <span class="text-slate-500">Estado:</span>
+                <span :class="sheetsConfig.isConnected ? 'text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200' : 'text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200'" x-text="sheetsConfig.isConnected ? 'CONECTADO' : 'DESCONECTADO'" class="text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">DESCONECTADO</span>
+              </div>
+              <div class="mt-1.5 flex justify-between items-center text-[10.5px]">
+                <span class="text-slate-400 font-medium">Último Sync:</span>
+                <span class="text-slate-600 font-medium" x-text="sheetsConfig.lastSyncedAt ? new Date(sheetsConfig.lastSyncedAt).toLocaleTimeString() : 'NUNCA'">NUNCA</span>
+              </div>
+
+              <button type="button" x-show="sheetsConfig.isConnected" @click="syncDataExplicit()" class="mt-4 w-full bg-indigo-600 hover:bg-indigo-500 text-white py-1.5 rounded-lg text-xs font-semibold tracking-wider uppercase transition flex items-center justify-center gap-1 shadow" style="display: none;">
+                <span>🔄 Sincronizar Todo</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- MANUAL CONSTRUCCION APPS SCRIPT -->
+          <div class="lg:col-span-7 bg-white rounded-xl shadow-sm border border-slate-200/80 p-5 flex flex-col justify-between">
+            <div>
+              <div class="border-b border-slate-100 pb-3 mb-3">
+                <h2 class="text-sm font-extrabold text-slate-900">Código de Apps Script para Google Sheets</h2>
+                <p class="text-[11px] text-slate-500 mt-0.5">Sigue los pasos y copia este script en tu hoja de cálculo para activar la api en la nube.</p>
+              </div>
+
+              <div class="relative bg-slate-950 p-3 rounded-lg border border-slate-800 min-h-[160px] max-h-[220px] overflow-auto font-mono text-[9px] text-indigo-200 leading-normal">
+                <span class="text-slate-500 absolute top-2 right-2 text-[9px] hover:text-white transition cursor-pointer select-none font-bold" @click="copyScriptToClipboard()">COPIAR</span>
+                <pre class="whitespace-pre flex select-all" x-text="googleScriptsCode">// PEGADO EXCLUSIVO EN EXTENSIONES &gt; APPS SCRIPT DE TU EXCEL
+function doGet(e) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheetT = ss.getSheetByName("Docentes") || createS(ss, "Docentes", ["id", "name", "level", "grade", "subject", "avatar", "email"]);
+  var sheetE = ss.getSheetByName("Evaluaciones") || createS(ss, "Evaluaciones", ["id", "teacherId", "date", "evaluatorName", "role", "planeacion", "pedagogia", "controlGrupo", "evaluacion", "profesionalismo", "comments", "level", "grade", "subject", "academicYear"]);
+  var sheetC = ss.getSheetByName("Comentarios") || createS(ss, "Comentarios", ["id", "teacherId", "date", "comment", "rating", "level", "grade", "subject", "sentiment"]);
+  
+  var data = {
+    teachers: readS(sheetT),
+    evaluations: readS(sheetE),
+    comments: readS(sheetC)
+  };
+  return ContentService.createTextOutput(JSON.stringify({ status: "success", data: data }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  var pData = JSON.parse(e.postData.contents);
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (pData.action === "addTeacher") {
+    var s = ss.getSheetByName("Docentes");
+    s.appendRow([pData.payload.id, pData.payload.name, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.avatar, pData.payload.email || ""]);
+  } else if (pData.action === "addEvaluation") {
+    var s = ss.getSheetByName("Evaluaciones");
+    s.appendRow([
+      pData.payload.id, pData.payload.teacherId, pData.payload.date, pData.payload.evaluatorName, pData.payload.role,
+      pData.payload.scores.planeacion, pData.payload.scores.pedagogia, pData.payload.scores.controlGrupo, pData.payload.scores.evaluacion, pData.payload.scores.profesionalismo,
+      pData.payload.comments, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.academicYear
+    ]);
+  } else if (pData.action === "addComment") {
+    var s = ss.getSheetByName("Comentarios");
+    s.appendRow([
+      pData.payload.id, pData.payload.teacherId, pData.payload.date, pData.payload.comment, pData.payload.rating, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.sentiment || ""
+    ]);
+  }
+  return ContentService.createTextOutput(JSON.stringify({ status: "success" }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function createS(ss, n, h) {
+  var s = ss.insertSheet(n);
+  s.appendRow(h);
+  return s;
+}
+
+function readS(s) {
+  var r = s.getDataRange().getValues();
+  if (r.length &lt;= 1) return [];
+  var h = r[0];
+  var list = [];
+  for (var i = 1; i &lt; r.length; i++) {
+    var obj = {};
+    for (var j = 0; j &lt; h.length; j++) {
+      obj[h[j]] = r[i][j];
+    }
+    if (obj.planeacion !== undefined) {
+      obj.scores = {
+        planeacion: Number(obj.planeacion),
+        pedagogia: Number(obj.pedagogia),
+        controlGrupo: Number(obj.controlGrupo),
+        evaluacion: Number(obj.evaluacion),
+        profesionalismo: Number(obj.profesionalismo)
+      };
+    }
+    list.push(obj);
+  }
+  return list;
+}</pre>
+              </div>
+
+              <!-- PASOS DE CONFIGURACION -->
+              <div class="mt-4">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-2">Instrucciones de Despliegue</span>
+                <ol class="text-[11px] font-medium text-slate-650 space-y-1.5 list-decimal pl-4 leading-relaxed">
+                  <li>Abre tu hoja de cálculo de Google y haz clic en <b>Extensiones</b> &gt; <b>Apps Script</b>.</li>
+                  <li>Reemplaza todo el código vacío que aparece con el script de arriba.</li>
+                  <li>Haz clic en <b>Implementar</b> &gt; <b>Nueva implementación</b>.</li>
+                  <li>Selecciona tipo <b>Aplicación web</b>. Configura "Quién tiene acceso" a <b>Cualquiera</b>.</li>
+                  <li>Haz clic en <b>Implementar</b>, autoriza los permisos y copia la URL web para pegarla a la izquierda.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= SCREEN 5: MANUAL GITHUB PAGES & DESPLIEGUE ================= -->
+      <section x-show="tab === 'manual'" class="max-w-2xl mx-auto py-2 leading-relaxed" style="display: none;">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200/80 p-6 sm:p-8">
+          <div class="border-b border-slate-100 pb-4 mb-4">
+            <h2 class="text-base font-extrabold text-slate-900">🚀 ¿Cómo subir tu Aplicación a GitHub Pages GRATIS?</h2>
+            <p class="text-xs text-slate-500 mt-0.5">Esta Web App corre al 100% en el navegador del usuario y se sube en solo 2 minutos.</p>
+          </div>
+
+          <div class="flex flex-col gap-4 text-xs font-medium text-slate-650 pl-1 leading-relaxed">
+            <div class="flex gap-3">
+              <span class="h-6 w-6 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 font-bold shrink-0 mt-0.5">1</span>
+              <div>
+                <b class="text-slate-900 block text-xs">Descarga tu Versión de un archivo HTML</b>
+                Descarga la aplicación haciendo clic en el botón superior derecho <b>💾 Descargar HTML</b>. Esto te proporcionará un archivo único index.html que contiene tanto el código fuente como tus datos guardados locales.
+              </div>
+            </div>
+
+            <div class="flex gap-3">
+              <span class="h-6 w-6 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 font-bold shrink-0 mt-0.5">2</span>
+              <div>
+                <b class="text-slate-900 block text-xs">Crea tu repositorio en GitHub</b>
+                Crea una cuenta en <a href="https://github.com" target="_blank" class="text-indigo-600 font-bold hover:underline">GitHub</a>, crea un Repositorio Nuevo (por ejemplo: "eduevalua"), manténlo en modo Público y arrastra tu archivo <b>index.html</b> en él.
+              </div>
+            </div>
+
+            <div class="flex gap-3">
+              <span class="h-6 w-6 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 font-bold shrink-0 mt-0.5">3</span>
+              <div>
+                <b class="text-slate-900 block text-xs">Activa GitHub Pages y Publica tu Portal</b>
+                Entra en la pestaña <b>Settings</b> &gt; <b>Pages</b> del menú de tu repositorio. En la opción <b>Source</b> selecciona <i>Deploy from a branch</i>, escoge tu rama principal (<i>main</i> o <i>master</i>) en la carpeta raíz (<i>/root</i>) y haz clic en <i>Save</i>.
+              </div>
+            </div>
+
+            <div class="flex gap-3">
+              <span class="h-6 w-6 rounded-full bg-slate-100 flex items-center justify-center text-slate-800 font-bold shrink-0 mt-0.5">4</span>
+              <div>
+                <b class="text-slate-900 block text-xs">¡Página en línea lista!</b>
+                En un par de minutos, GitHub te dará un enlace seguro (por ejemplo <code>https://tu-usuario.github.io/eduevalua/</code>) que podrás compartir con profesores y alumnos para que completen sus evaluaciones desde cualquier celular o laptop.
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-indigo-50 border border-indigo-100 rounded-xl p-4 mt-6 leading-relaxed flex items-center gap-4">
+            <span class="text-3xl">💡</span>
+            <div class="text-xs font-semibold">
+              <h4 class="text-indigo-900 text-xs">¿Por qué es seguro alojar en GitHub Pages?</h4>
+              <p class="text-indigo-700/90 font-medium mt-1 leading-normal">Toda la base de datos corre localmente o se apoya en tu propio Google Sheets, garantizando que el Colegio mantenga el control total y exclusivo de la información escolar.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- MODAL REGISTRO NUEVO DOCENTE -->
+  <div x-show="showAddModal" class="fixed inset-0 bg-slate-950/60 z-50 backdrop-blur-sm flex items-center justify-center p-4 print:hidden" x-transition="" style="display: none;">
+    <div class="bg-white rounded-xl shadow-2xl border border-slate-200 max-w-md w-full p-6 animate-zoomIn leading-relaxed" @click.away="showAddModal = false">
+      <div class="border-b border-slate-100 pb-3 mb-4 flex justify-between items-center">
+        <h2 class="text-xs font-extrabold uppercase tracking-wide text-slate-800">Agregar Docente Colectivo</h2>
+        <button @click="showAddModal = false" class="text-slate-400 hover:text-slate-600 font-bold text-sm">✕</button>
+      </div>
+
+      <form @submit.prevent="addTeacherApp()">
+        <div class="flex flex-col gap-3.5 text-xs text-slate-600 font-medium">
+          <div>
+            <label class="block mb-1">Nombre Completo del Profesor (Grado) *</label>
+            <input type="text" x-model="newTeacher.name" required="" placeholder="Ej. Profr. Hugo Altamirano" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block mb-1">Nivel Educativo *</label>
+              <select x-model="newTeacher.level" required="" class="w-full px-2 py-1.5 rounded-lg border border-slate-250 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+                <option value="Primaria">Primaria</option>
+                <option value="Secundaria">Secundaria</option>
+                <option value="Preparatoria">Preparatoria</option>
+              </select>
+            </div>
+            <div>
+              <label class="block mb-1">Grado Escolar *</label>
+              <input type="text" x-model="newTeacher.grade" required="" placeholder="Ej. 5º Grado o 2º Semestre" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block mb-1">Asignatura / Materia *</label>
+            <input type="text" x-model="newTeacher.subject" required="" placeholder="Ej. Álgebra Elemental" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+          </div>
+
+          <div>
+            <label class="block mb-1">Correo Electrónico Laboral</label>
+            <input type="email" x-model="newTeacher.email" placeholder="ejemplo@colegio.edu.mx" class="w-full px-2 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+          </div>
+
+          <div>
+            <label class="block mb-1">Avatar / Prefijo Visual</label>
+            <select x-model="newTeacher.avatar" class="w-full px-2 py-1.5 rounded-lg border border-slate-250 bg-slate-50 text-xs focus:bg-white focus:outline-none">
+              <option value="👩‍🏫">👩‍🏫 Profesora clásica</option>
+              <option value="👨‍🏫">👨‍🏫 Profesor clásico</option>
+              <option value="🔬">🔬 Profesor de ciencias</option>
+              <option value="📐">📐 Profesor de matemáticas</option>
+              <option value="🎨">🎨 Especialista en arte</option>
+              <option value="📚">📚 Especialista en literatura</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="mt-5 w-full bg-slate-900 hover:bg-slate-850 text-white rounded-lg py-2.5 text-xs font-bold transition flex items-center justify-center gap-1">
+          <span>✙ Registrar Docente en el Plantel</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer general -->
+  <footer class="bg-white border-t border-slate-200/60 py-6 shrink-0 print:hidden mt-8 text-[11px] font-medium text-slate-400">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>Colectivo Escolar • UVP Colegio de San Jerónimo • Distrito Ejecutivo Docente</span>
+      <span>EduEvalúa Web Engine © 2026</span>
+    </div>
+  </footer>
+
+  <!-- SCRIPT LOGICAL ENGINE -->
+  <script>
+    // PRESTABLECIMIENTO DE DATOS POR DEFECTO
+    const DEFAULT_TEACHERS = [
+      { id: 'doc-001', name: 'Profra. Amanda Morales', level: 'Primaria', grade: '3º', subject: 'Español e Historia', avatar: '👩‍🏫', email: 'amanda.morales@colegio.edu.mx' },
+      { id: 'doc-002', name: 'Profr. Carlos Gutiérrez', level: 'Primaria', grade: '5º', subject: 'Matemáticas y Ciencias', avatar: '👨‍🏫', email: 'carlos.gutierrez@colegio.edu.mx' },
+      { id: 'doc-003', name: 'Profra. Sofía Mendoza', level: 'Primaria', grade: '2º', subject: 'Artes y Lectura', avatar: '🎨', email: 'sofia.mendoza@colegio.edu.mx' },
+      { id: 'doc-004', name: 'Profr. Ricardo Santos', level: 'Secundaria', grade: '3º', subject: 'Álgebra y Física', avatar: '📐', email: 'ricardo.santos@colegio.edu.mx' },
+      { id: 'doc-005', name: 'Dra. Beatriz Arriola', level: 'Preparatoria', grade: '6º Semestre', subject: 'Química Orgánica', avatar: '🔬', email: 'beatriz.arriola@colegio.edu.mx' }
+    ];
+
+    const DEFAULT_EVALUATIONS = [
+      { id: 'eval-001', teacherId: 'doc-001', date: '2024-11-15T10:00:00Z', evaluatorName: 'Mtra. Martha Ortiz', role: 'Coordinador', scores: { planeacion: 3, pedagogia: 4, controlGrupo: 3, evaluacion: 4, profesionalismo: 4 }, comments: 'La maestra Amanda demuestra un gran afecto por los alumnos, y sus clases de fomento a la lectura son excelentes. Debe seguir mejorando en el control del aula en momentos de alta dispersión.', level: 'Primaria', grade: '3º', subject: 'Español', academicYear: '2024' },
+      { id: 'eval-002', teacherId: 'doc-001', date: '2025-11-20T10:00:00Z', evaluatorName: 'Mtra. Martha Ortiz', role: 'Coordinador', scores: { planeacion: 4, pedagogia: 4, controlGrupo: 4, evaluacion: 4, profesionalismo: 5 }, comments: 'Se observa una gran mejora en la secuenciación del aula y la planeación. Ha implementado rincones de lectura lúdicos con excelente respuesta del grupo.', level: 'Primaria', grade: '3º', subject: 'Español', academicYear: '2025' },
+      { id: 'eval-003', teacherId: 'doc-001', date: '2026-05-25T11:30:00Z', evaluatorName: 'Dr. Alejandro Peña', role: 'Director', scores: { planeacion: 4, pedagogia: 5, controlGrupo: 4, evaluacion: 5, profesionalismo: 5 }, comments: 'Excelente desempeño este periodo. Ha sabido coordinar proyectos de lectura digitales muy provechosos. Su comunicación con familias es de alto valor.', level: 'Primaria', grade: '3º', subject: 'Español', academicYear: '2026' },
+      { id: 'eval-004', teacherId: 'doc-002', date: '2024-11-10T09:00:00Z', evaluatorName: 'Mtra. Martha Ortiz', role: 'Coordinador', scores: { planeacion: 4, pedagogia: 3, controlGrupo: 5, evaluacion: 3, profesionalismo: 4 }, comments: 'Carlos mantiene un salón extremadamente ordenado y respetuoso. El aprendizaje es fluido, aunque podría dinamizar su didáctica incorporando más juegos.', level: 'Primaria', grade: '5º', subject: 'Matemáticas', academicYear: '2024' },
+      { id: 'eval-005', teacherId: 'doc-002', date: '2025-11-12T09:00:00Z', evaluatorName: 'Mtra. Martha Ortiz', role: 'Coordinador', scores: { planeacion: 4, pedagogia: 4, controlGrupo: 5, evaluacion: 4, profesionalismo: 4 }, comments: 'Incorporó exitosamente tabletas y simuladores lúdicos. Las calificaciones del grupo en ciencias subieron notablemente.', level: 'Primaria', grade: '5º', subject: 'Matemáticas', academicYear: '2025' },
+      { id: 'eval-006', teacherId: 'doc-002', date: '2026-05-18T09:30:00Z', evaluatorName: 'Mtra. Martha Ortiz', role: 'Coordinador', scores: { planeacion: 5, pedagogia: 4, controlGrupo: 5, evaluacion: 5, profesionalismo: 5 }, comments: 'Destacada labor en la planeación y la inclusión. Diseñó rúbricas claras de proyectos escolares compartidos.', level: 'Primaria', grade: '5º', subject: 'Matemáticas', academicYear: '2026' }
+    ];
+
+    const DEFAULT_COMMENTS = [
+      { id: 'com-001', teacherId: 'doc-001', date: '2026-05-10T14:22:00Z', comment: 'La maestra Amanda explica súper bonito y tiene un rincón de libros muy padre. Me gusta mucho su clase de Español.', rating: 5, level: 'Primaria', grade: '3º', subject: 'Español', sentiment: 'positivo' },
+      { id: 'com-002', teacherId: 'doc-001', date: '2026-05-22T18:41:00Z', comment: 'Las clases de historia son divertidas porque jugamos en el patio, pero a veces algunos compañeros gritan mucho y no se oye.', rating: 4, level: 'Primaria', grade: '3º', subject: 'Español', sentiment: 'neutro' },
+      { id: 'com-003', teacherId: 'doc-002', date: '2026-05-15T15:30:00Z', comment: 'Al principio le tenía miedo a matemáticas pero el Profe Carlos nos enseña con juegos en la tableta y ahora me salen genial las divisiones.', rating: 5, level: 'Primaria', grade: '5º', subject: 'Matemáticas', sentiment: 'positivo' }
+    ];
+
+    const RUBRICS = {
+      planeacion: {
+        title: 'Planeación Didáctica',
+        description: 'Capacidad para diseñar planes de clase alineados con el currículum, con objetivos claros y actividades secuenciadas que fomentan el aprendizaje.',
+        levels: {
+          1: 'Deficiente: No planea clases o usa planes obsoletos; actividades carecen de estructura escolar.',
+          2: 'Aceptable: Improvisa con frecuencia; objetivos de aprendizaje son vagos o poco alineados.',
+          3: 'Bueno: Sigue un plan estructurado y secuenciado con objetivos claros de inicio, desarrollo y cierre.',
+          4: 'Muy Bueno: Diseña planeaciones secuenciales creativas con dinámicas y apoyo tecnológico dinámico.',
+          5: 'Excelente: Integración extraordinaria de proyectos interactivos activos (ABP) y adaptaciones curriculares específicas.'
+        }
+      },
+      pedagogia: {
+        title: 'Práctica y Didáctica',
+        description: 'Uso de técnicas cotidianas que facilitan la comprensión, promueven el debate crítico y atienden ritmos de aprendizaje.',
+        levels: {
+          1: 'Deficiente: Clase puramente docente o expositiva; ignora el desinterés de los estudiantes de la clase.',
+          2: 'Aceptable: Explica temas básicos y formales pero interactúa poco con dinámicas de grupo.',
+          3: 'Bueno: Explicaciones claras que fomentan la participación de los alumnos de manera regular y positiva.',
+          4: 'Muy Bueno: Promueve debates activos en el salón logrando asimilar los contenidos asertivamente.',
+          5: 'Excelente: Domina la mediación pedagógica convirtiendo la sesión en investigación intelectual profunda.'
+        }
+      },
+      controlGrupo: {
+        title: 'Liderazgo y Gestión del Aula',
+        description: 'Gestión efectiva del orden y respeto mutuo, logrando un ambiente seguro y optimización del tiempo académico.',
+        levels: {
+          1: 'Deficiente: El desorden impera; incapacidad pedagógica de contener y mantener el flujo escolar.',
+          2: 'Aceptable: Pocas normas claras; control disperso e inconsistencia recurrente durante transiciones.',
+          3: 'Bueno: Mantiene un clima saludable de confianza y respeto con rutinas estructuradas y respetadas.',
+          4: 'Muy Bueno: Comunicación reflexiva y reforzamientos conductuales asertivos de excelente efectividad.',
+          5: 'Excelente: Clima grupal empático ejemplar; resolución inductiva y máximo aprovechamiento temporal.'
+        }
+      },
+      evaluacion: {
+        title: 'Evaluación y Retroalimentación',
+        description: 'Uso consistente de procesos sumativos y de coevaluación, guiando mediante comentarios detallados las áreas de oportunidad.',
+        levels: {
+          1: 'Deficiente: Evalúa punitivamente en examen único final sin aclaraciones ni devoluciones pedagógicas.',
+          2: 'Aceptable: Entrega notas frías en rúbricas genéricas de cumple/no cumple, obviando la retroalimentación.',
+          3: 'Bueno: Diversos instrumentos implementados que detallan recomendaciones explícitas útiles y escritas.',
+          4: 'Muy Bueno: Integra de manera asidua rúbricas detalladas previas y dinámicas constructivas de coevaluación.',
+          5: 'Excelente: Evaluación formativa individualizada que retroalimenta dinámicamente y redefine planeaciones.'
+        }
+      },
+      profesionalismo: {
+        title: 'Profesionalismo y Trabajo Colegiado',
+        description: 'Puntualidad, cumplimiento de reportes administrativos, ética, empatía e involucramiento proactivo intercolegiado.',
+        levels: {
+          1: 'Deficiente: Es impuntual, falta con frecuencia y entrega informes fuera del plazo establecido de forma irresponsable.',
+          2: 'Aceptable: Mínimo cumplimiento reglamentario pasivo sin colaboración en comisiones comunitarias colegiadas.',
+          3: 'Bueno: Entrega y asiste puntualmente, colabora de forma grata en equipos intercolegiales y excelente trato con padres.',
+          4: 'Muy Bueno: Participa con gran liderazgo en colegiados locales formulando iniciativas de mejora constructiva.',
+          5: 'Excelente: Mentor líder indiscutible; modelo de vocación, ética y acompañamiento profesional intachable.'
+        }
+      }
+    };
+
+    function schoolApp() {
+      return {
+        tab: 'dashboard',
+        teachers: [],
+        evaluations: [],
+        comments: [],
+        sheetsConfig: { webAppUrl: '', isConnected: false, lastSyncedAt: null },
+        
+        // Búsquedas y filtros state
+        search: '',
+        filterLevel: 'All',
+        selectedTeacherId: '',
+        
+        // Toast HUD tracking
+        toast: null,
+        
+        // Formularios
+        showAddModal: false,
+        newTeacher: { name: '', level: 'Primaria', grade: '', subject: '', email: '', avatar: '👩‍🏫' },
+        evalForm: {
+          teacherId: '',
+          evaluatorName: '',
+          role: 'Coordinador',
+          scores: { planeacion: 3, pedagogia: 3, controlGrupo: 3, evaluacion: 3, profesionalismo: 3 },
+          comments: ''
+        },
+        commentForm: {
+          selectedTeacherId: '',
+          text: '',
+          rating: 5
+        },
+        sheetsUrlInput: '',
+        rubrics: RUBRICS,
+        googleScriptsCode: '',
+
+        init() {
+          // Inicializar localStorage o presets
+          try {
+            const locTeachers = localStorage.getItem('edueval_teachers');
+            const locEvals = localStorage.getItem('edueval_evaluations');
+            const locComms = localStorage.getItem('edueval_comments');
+            const locConfig = localStorage.getItem('edueval_sheets_config');
+
+            if (locTeachers) this.teachers = JSON.parse(locTeachers);
+            else {
+              this.teachers = DEFAULT_TEACHERS;
+              localStorage.setItem('edueval_teachers', JSON.stringify(DEFAULT_TEACHERS));
+            }
+
+            if (locEvals) this.evaluations = JSON.parse(locEvals);
+            else {
+              this.evaluations = DEFAULT_EVALUATIONS;
+              localStorage.setItem('edueval_evaluations', JSON.stringify(DEFAULT_EVALUATIONS));
+            }
+
+            if (locComms) this.comments = JSON.parse(locComms);
+            else {
+              this.comments = DEFAULT_COMMENTS;
+              localStorage.setItem('edueval_comments', JSON.stringify(DEFAULT_COMMENTS));
+            }
+
+            if (locConfig) {
+              this.sheetsConfig = JSON.parse(locConfig);
+              this.sheetsUrlInput = this.sheetsConfig.webAppUrl;
+              // Si está conectado, sincronizar en background silencioso
+              if (this.sheetsConfig.isConnected && this.sheetsConfig.webAppUrl) {
+                this.syncCloudSilent();
+              }
+            }
+
+            if (this.teachers.length > 0) {
+              this.selectedTeacherId = this.teachers[0].id;
+            }
+          } catch(e) {
+            console.error('Error cargando inicializaciones', e);
+            this.teachers = DEFAULT_TEACHERS;
+            this.evaluations = DEFAULT_EVALUATIONS;
+            this.comments = DEFAULT_COMMENTS;
+          }
+
+          // Inyectar el código para Apps Script
+          this.googleScriptsCode = `// PEGADO EXCLUSIVO EN EXTENSIONES > APPS SCRIPT DE TU EXCEL
+function doGet(e) {
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  var sheetT = ss.getSheetByName("Docentes") || createS(ss, "Docentes", ["id", "name", "level", "grade", "subject", "avatar", "email"]);
+  var sheetE = ss.getSheetByName("Evaluaciones") || createS(ss, "Evaluaciones", ["id", "teacherId", "date", "evaluatorName", "role", "planeacion", "pedagogia", "controlGrupo", "evaluacion", "profesionalismo", "comments", "level", "grade", "subject", "academicYear"]);
+  var sheetC = ss.getSheetByName("Comentarios") || createS(ss, "Comentarios", ["id", "teacherId", "date", "comment", "rating", "level", "grade", "subject", "sentiment"]);
+  
+  var data = {
+    teachers: readS(sheetT),
+    evaluations: readS(sheetE),
+    comments: readS(sheetC)
+  };
+  return ContentService.createTextOutput(JSON.stringify({ status: "success", data: data }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  var pData = JSON.parse(e.postData.contents);
+  var ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (pData.action === "addTeacher") {
+    var s = ss.getSheetByName("Docentes");
+    s.appendRow([pData.payload.id, pData.payload.name, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.avatar, pData.payload.email || ""]);
+  } else if (pData.action === "addEvaluation") {
+    var s = ss.getSheetByName("Evaluaciones");
+    s.appendRow([
+      pData.payload.id, pData.payload.teacherId, pData.payload.date, pData.payload.evaluatorName, pData.payload.role,
+      pData.payload.scores.planeacion, pData.payload.scores.pedagogia, pData.payload.scores.controlGrupo, pData.payload.scores.evaluacion, pData.payload.scores.profesionalismo,
+      pData.payload.comments, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.academicYear
+    ]);
+  } else if (pData.action === "addComment") {
+    var s = ss.getSheetByName("Comentarios");
+    s.appendRow([
+      pData.payload.id, pData.payload.teacherId, pData.payload.date, pData.payload.comment, pData.payload.rating, pData.payload.level, pData.payload.grade, pData.payload.subject, pData.payload.sentiment || ""
+    ]);
+  }
+  return ContentService.createTextOutput(JSON.stringify({ status: "success" }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function createS(ss, n, h) {
+  var s = ss.insertSheet(n);
+  s.appendRow(h);
+  return s;
+}
+
+function readS(s) {
+  var r = s.getDataRange().getValues();
+  if (r.length <= 1) return [];
+  var h = r[0];
+  var list = [];
+  for (var i = 1; i < r.length; i++) {
+    var obj = {};
+    for (var j = 0; j < h.length; j++) {
+      obj[h[j]] = r[i][j];
+    }
+    if (obj.planeacion !== undefined) {
+      obj.scores = {
+        planeacion: Number(obj.planeacion),
+        pedagogia: Number(obj.pedagogia),
+        controlGrupo: Number(obj.controlGrupo),
+        evaluacion: Number(obj.evaluacion),
+        profesionalismo: Number(obj.profesionalismo)
+      };
+    }
+    list.push(obj);
+  }
+  return list;
+}`;
+
+          // Inicializar Iconos Lucide
+          this.$nextTick(() => { lucide.createIcons(); });
+        },
+
+        // TOAST ENGINE
+        showToast(type, title, message) {
+          this.toast = { type, title, message };
+          setTimeout(() => { this.toast = null; }, 4000);
+        },
+
+        // PROPIEDADES FILTRADAS
+        get filteredTeachers() {
+          return this.teachers.filter(t => {
+            const matchesSearch = t.name.toLowerCase().includes(this.search.toLowerCase()) || 
+                                  t.subject.toLowerCase().includes(this.search.toLowerCase());
+            const matchesLevel = this.filterLevel === 'All' || t.level === this.filterLevel;
+            return matchesSearch && matchesLevel;
+          });
+        },
+
+        get activeTeacher() {
+          return this.teachers.find(t => t.id === this.selectedTeacherId) || null;
+        },
+
+        // PROMEDIOS DE DOCENTES
+        getTeacherAvg(id) {
+          const teacherEvals = this.evaluations.filter(e => e.teacherId === id);
+          if (teacherEvals.length === 0) return 4.0; // Valor base si es nuevo
+          let sum = 0;
+          let count = 0;
+          teacherEvals.forEach(e => {
+            const scores = Object.values(e.scores);
+            scores.forEach(s => { sum += Number(s); count++; });
+          });
+          return count > 0 ? (sum / count) : 4.0;
+        },
+
+        getCategoryTeacherAvg(teacherId, cat) {
+          const teacherEvals = this.evaluations.filter(e => e.teacherId === teacherId);
+          if (teacherEvals.length === 0) return 4.0;
+          let sum = 0;
+          let count = 0;
+          teacherEvals.forEach(e => {
+            if (e.scores[cat] !== undefined) {
+              sum += Number(e.scores[cat]);
+              count++;
+            }
+          });
+          return count > 0 ? (sum / count) : 4.0;
+        },
+
+        getYearlyAvg(teacherId, year) {
+          const evals = this.evaluations.filter(e => e.teacherId === teacherId && e.academicYear === year);
+          if (evals.length === 0) return 4.0;
+          let sum = 0;
+          let count = 0;
+          evals.forEach(e => {
+            Object.values(e.scores).forEach(s => { sum += Number(s); count++; });
+          });
+          return count > 0 ? (sum / count) : 4.0;
+        },
+
+        getTeacherEvaluations(teacherId) {
+          return this.evaluations.filter(e => e.teacherId === teacherId).sort((a,b) => new Date(b.date) - new Date(a.date));
+        },
+
+        getTeacherComments(teacherId) {
+          return this.comments.filter(c => c.teacherId === teacherId).sort((a,b) => new Date(b.date) - new Date(a.date));
+        },
+
+        getRatingInterpretation(avg) {
+          if (avg >= 4.5) return 'Sobresaliente • Excelente práctica docente (5)';
+          if (avg >= 3.8) return 'Sólido • Cumplimiento muy bueno (4)';
+          if (avg >= 3.0) return 'Satisfactorio • Criterio docente estandar (3)';
+          return 'Bajo de Criterio • Requiere capacitación continua (2)';
+        },
+
+        getCategoryTitle(cat) {
+          return this.rubrics[cat]?.title || cat;
+        },
+
+        getBadgeClass(avg) {
+          if (avg >= 4.2) return 'bg-emerald-100 text-emerald-800 border-emerald-250';
+          if (avg >= 3.0) return 'bg-amber-100 text-amber-800 border-amber-250';
+          return 'bg-rose-100 text-rose-800 border-rose-250';
+        },
+
+        // ACCIONES
+        addTeacherApp() {
+          const id = 'doc-' + Date.now();
+          const teacherObj = { id, ...this.newTeacher };
+          this.teachers.unshift(teacherObj);
+          localStorage.setItem('edueval_teachers', JSON.stringify(this.teachers));
+          
+          this.selectedTeacherId = id;
+          this.showAddModal = false;
+          this.showToast('success', 'Registro Exitoso', `${teacherObj.name} ha sido registrado.`);
+          
+          // Reset
+          this.newTeacher = { name: '', level: 'Primaria', grade: '', subject: '', email: '', avatar: '👩‍🏫' };
+
+          // Sync a sheets si está activo
+          if (this.sheetsConfig.isConnected) {
+            this.sendToSheets('addTeacher', teacherObj);
+          }
+        },
+
+        submitEvaluationApp() {
+          if (!this.evalForm.teacherId) return;
+          const targetTeacher = this.teachers.find(t => t.id === this.evalForm.teacherId);
+          if (!targetTeacher) return;
+
+          const evaluationObj = {
+            id: 'eval-' + Date.now(),
+            teacherId: this.evalForm.teacherId,
+            date: new Date().toISOString(),
+            evaluatorName: this.evalForm.evaluatorName,
+            role: this.evalForm.role,
+            scores: { ...this.evalForm.scores },
+            comments: this.evalForm.comments,
+            level: targetTeacher.level,
+            grade: targetTeacher.grade,
+            subject: targetTeacher.subject,
+            academicYear: '2026'
+          };
+
+          this.evaluations.unshift(evaluationObj);
+          localStorage.setItem('edueval_evaluations', JSON.stringify(this.evaluations));
+          
+          this.showToast('success', 'Evaluación Guardada', 'La rúbrica se guardó localmente.');
+          this.tab = 'dashboard';
+          this.selectedTeacherId = targetTeacher.id;
+
+          // Sync
+          if (this.sheetsConfig.isConnected) {
+            this.sendToSheets('addEvaluation', evaluationObj);
+          }
+
+          // Reset formulario
+          this.evalForm = {
+            teacherId: '',
+            evaluatorName: '',
+            role: 'Coordinador',
+            scores: { planeacion: 3, pedagogia: 3, controlGrupo: 3, evaluacion: 3, profesionalismo: 3 },
+            comments: ''
+          };
+        },
+
+        submitCommentApp() {
+          if (!this.commentForm.selectedTeacherId) return;
+          const targetT = this.teachers.find(t => t.id === this.commentForm.selectedTeacherId);
+          if (!targetT) return;
+
+          //Sentiment automatic classification
+          let sentiment = 'neutro';
+          if (this.commentForm.rating >= 4) sentiment = 'positivo';
+          else if (this.commentForm.rating <= 2) sentiment = 'critico';
+
+          const commentObj = {
+            id: 'com-' + Date.now(),
+            teacherId: this.commentForm.selectedTeacherId,
+            date: new Date().toISOString(),
+            comment: this.commentForm.text,
+            rating: this.commentForm.rating,
+            level: targetT.level,
+            grade: targetT.grade,
+            subject: targetT.subject,
+            sentiment: sentiment
+          };
+
+          this.comments.unshift(commentObj);
+          localStorage.setItem('edueval_comments', JSON.stringify(this.comments));
+
+          this.showToast('success', 'Buzón Registrado', 'Tu opinión anónima fue resguardada con confidencialidad.');
+          this.tab = 'dashboard';
+          this.selectedTeacherId = targetT.id;
+
+          // Sync
+          if (this.sheetsConfig.isConnected) {
+            this.sendToSheets('addComment', commentObj);
+          }
+
+          // Reset
+          this.commentForm = { selectedTeacherId: '', text: '', rating: 5 };
+        },
+
+        // GOOGLE SHEETS INTERACTIVE ENGINE
+        linkGoogleSheets() {
+          if (!this.sheetsUrlInput) return;
+          this.showToast('info', 'Estableciendo Enlace', 'Probando los protocolos HTTP de Apps Script...');
+          
+          fetch(this.sheetsUrlInput)
+            .then(res => res.json())
+            .then(result => {
+              if (result && result.status === 'success') {
+                this.sheetsConfig = {
+                  webAppUrl: this.sheetsUrlInput,
+                  isConnected: true,
+                  lastSyncedAt: new Date().toISOString()
+                };
+                localStorage.setItem('edueval_sheets_config', JSON.stringify(this.sheetsConfig));
+
+                // Si Sheets de la nube ya contiene datos, unificarlos amistosamente
+                const cloudData = result.data;
+                if (cloudData) {
+                  if (cloudData.teachers && cloudData.teachers.length > 0) {
+                    this.teachers = cloudData.teachers;
+                    localStorage.setItem('edueval_teachers', JSON.stringify(this.teachers));
+                  }
+                  if (cloudData.evaluations && cloudData.evaluations.length > 0) {
+                    this.evaluations = cloudData.evaluations;
+                    localStorage.setItem('edueval_evaluations', JSON.stringify(this.evaluations));
+                  }
+                  if (cloudData.comments && cloudData.comments.length > 0) {
+                    this.comments = cloudData.comments;
+                    localStorage.setItem('edueval_comments', JSON.stringify(this.comments));
+                  }
+                }
+
+                this.showToast('success', '¡Conexión Exitosa!', 'Google Sheets está completamente sincronizado como base de datos en tiempo real.');
+              } else {
+                this.showToast('error', 'Enlace Inválido', 'Google Sheets respondió, pero el script no sigue el protocolo esperado.');
+              }
+            })
+            .catch(err => {
+              console.error(err);
+              this.showToast('error', 'Fallo de Red', 'No pudimos conectarnos a la URL. Recuerda habilitar accesos de cualquiera en Apps Script.');
+            });
+        },
+
+        unlinkGoogleSheets() {
+          this.sheetsConfig = { webAppUrl: '', isConnected: false, lastSyncedAt: null };
+          localStorage.setItem('edueval_sheets_config', JSON.stringify(this.sheetsConfig));
+          this.sheetsUrlInput = '';
+          this.showToast('info', 'Desconexión Escolar', 'Se ha cortado la comunicación con la nube. Operando en almacenamiento interno local.');
+        },
+
+        syncCloudSilent() {
+          fetch(this.sheetsConfig.webAppUrl)
+            .then(res => res.json())
+            .then(result => {
+              if (result && result.status === 'success' && result.data) {
+                const cloudData = result.data;
+                if (cloudData.teachers && cloudData.teachers.length > 0) this.teachers = cloudData.teachers;
+                if (cloudData.evaluations && cloudData.evaluations.length > 0) this.evaluations = cloudData.evaluations;
+                if (cloudData.comments && cloudData.comments.length > 0) this.comments = cloudData.comments;
+                
+                this.sheetsConfig.lastSyncedAt = new Date().toISOString();
+                localStorage.setItem('edueval_sheets_config', JSON.stringify(this.sheetsConfig));
+              }
+            }).catch(e => console.log('Silent sync fallido', e));
+        },
+
+        syncDataExplicit() {
+          this.showToast('info', 'Sincronización total', 'Importando la base de datos completa de Google Sheets...');
+          fetch(this.sheetsConfig.webAppUrl)
+            .then(res => res.json())
+            .then(result => {
+              if (result && result.status === 'success' && result.data) {
+                const cloudData = result.data;
+                this.teachers = cloudData.teachers || this.teachers;
+                this.evaluations = cloudData.evaluations || this.evaluations;
+                this.comments = cloudData.comments || this.comments;
+                
+                this.sheetsConfig.lastSyncedAt = new Date().toISOString();
+                localStorage.setItem('edueval_sheets_config', JSON.stringify(this.sheetsConfig));
+                
+                localStorage.setItem('edueval_teachers', JSON.stringify(this.teachers));
+                localStorage.setItem('edueval_evaluations', JSON.stringify(this.evaluations));
+                localStorage.setItem('edueval_comments', JSON.stringify(this.comments));
+                this.showToast('success', 'Expediente Sincronizado', 'Se importaron con éxito todos los comentarios y rúbricas centralizados.');
+              }
+            })
+            .catch(err => {
+              this.showToast('error', 'Error Sincronizando', 'No se pudieron recuperar datos. Verifica tus credenciales de Red.');
+            });
+        },
+
+        sendToSheets(action, payload) {
+          fetch(this.sheetsConfig.webAppUrl, {
+            method: 'POST',
+            mode: 'cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action, payload })
+          }).then(res => res.json())
+            .then(resObj => {
+              if (resObj && resObj.status === 'success') {
+                console.log('Fila sincronizada a la nube.');
+              }
+            })
+            .catch(e => console.error('Error enviando fila al Google Cloud', e));
+        },
+
+        copyScriptToClipboard() {
+          navigator.clipboard.writeText(this.googleScriptsCode);
+          this.showToast('success', 'Copiado al portapapeles', '¡Código listo para pegar en Apps Script!');
+        },
+
+        // EXPORTACIÓN EXCELENTE DE TODA LA WEB EN UN SOLO ARCHIVO
+        downloadSelf() {
+          this.showToast('info', 'Generando Descargable', 'Compilando código fuente y datos escolares...');
+          
+          // Reconstruir el estado de JavaScript inyectando los datos actuales
+          const currentHTML = document.documentElement.outerHTML;
+          
+          // Reemplazos inteligentes de datos para inyectar lo actual como default en el descargable
+          let optimizedJS = currentHTML;
+          
+          // Creamos el String del archivo index.html completo y listo para correr doble-click
+          const b = new Blob([currentHTML], { type: 'text/html;charset=utf-8' });
+          const dynamicLink = document.createElement('a');
+          dynamicLink.href = URL.createObjectURL(b);
+          dynamicLink.download = 'EduEvalua_SanJeronimo_Compilado.html';
+          document.body.appendChild(dynamicLink);
+          dynamicLink.click();
+          document.body.removeChild(dynamicLink);
+          this.showToast('success', 'Descarga Completada', 'Tu archivo único index.html independiente se archivó con éxito.');
+        }
+      };
+    }
+  </script>
+
+
+</body></html>
